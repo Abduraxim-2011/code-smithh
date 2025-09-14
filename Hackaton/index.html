@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>Hackaton</title>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+
+
+            <div class="flex">
+                <h1>Logo</h1>
+
+                <div class="flex">
+
+
+                    
+
+                    <a href="#about ">
+                        Biz haqimizda
+                    </a>
+
+                    <a href="#xizmat ">
+                        Bizning xizmatlarimiz
+                    </a>
+
+                    <a href="#Navbat">
+                        Navbat olish
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+<main id="about" class="main">
+  <div class="main-content">
+    <div class="text">
+      <h1>Sog‘lom tabassum – baxtli hayot</h1>
+      <p>
+        Bizning stomatologiya markazimizda zamonaviy texnologiyalar va 
+        shaxsiy yondashuv bilan professional davolash xizmatlari taqdim etiladi.  
+        Sizning tabassumingizni yanada go‘zal va sog‘lom qilamiz.
+      </p>
+      <a href="#" class="btn">Qabulga yozilish</a>
+    </div>
+    <div class="image">
+      <img src="./img/Stomotolog.jpg" alt="Stomatolog">
+    </div>
+  </div>
+</main>
+
+<nav>
+
+<section id="xizmat"  class="services-section">
+  <h2>Bizning Xizmatlarimiz:</h2>
+  <div class="card-grid">
+    <div class="card">
+      <i class="fas fa-stethoscope"></i>
+      <h3>Terapiya</h3>
+      <p>Kattalar va bolalar uchun keng tarqalgan kasalliklarni tekshirish, davolash va oldini olish.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-tooth"></i>
+      <h3>Stomatologiya</h3>
+      <p>Professional stomatologik davolash, tozalash, protezlash va estetika.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-heartbeat"></i>
+      <h3>Kardiologiya</h3>
+      <p>Yurak-qon tomir kasalliklarini tashxislash va davolash.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-brain"></i>
+      <h3>Nevrologiya</h3>
+      <p>Nevrologik kasalliklar va og'riq sindromlari uchun maslahatlar va terapiya.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-user-md"></i>
+      <h3>Shifokor maslahatlari</h3>
+      <p>Mutaxassislar bilan uchrashuvlar: ginekolog, endokrinolog, KBB va boshqalar.</p>
+    </div>
+    <div class="card">
+  <i class="fas fa-x-ray"></i>
+  <h3>Rentgen va UZI</h3>
+  <p>Organ va to‘qimalarning holatini aniqlash uchun zamonaviy tasvirlash usullari.</p>
+</div>
+<div class="card">
+  <i class="fas fa-syringe"></i>
+  <h3>Vaksinalar</h3>
+  <p>Bolalar va kattalar uchun emlash, xalqaro talablar asosida.</p>
+</div>
+
+<div class="card">
+  <i class="fas fa-child"></i>
+  <h3>Pediatriya</h3>
+  <p>Yosh bolalarning salomatligi, rivojlanishi va immunitet nazorati.</p>
+</div>
+
+
+
+  </div>
+</section>
+</nav>
+
+<section id="Navbat" class="FormSec">
+
+        <br>
+        <form id="form" class="inputs">
+            <br>
+            <h1>Navbat olish uchun: </h1>
+            <br>
+
+            <div class="inputBox">
+                <div class="flex-NoAlign">
+
+                    <i class="fa-solid fa-user"></i>
+
+          <input id="name" type="text" placeholder="Ism Familyangiz">
+
+
+
+                </div>
+            </div>
+            <br>
+            <div class="inputBox">
+                <div class="flex-NoAlign">
+
+                    <i class="fa-solid fa-phone"></i>
+
+
+
+                   <input id="phone" type="text" placeholder="Telefon raqamingiz">
+                </div>
+
+            </div>
+            <br>
+            <div class="inputBox">
+                <div class="flex-NoAlign">
+                    <i class="fa-solid fa-user-plus"></i>
+<input id="age" type="number" placeholder="Yoshingiz">
+                </div>
+            </div>
+            <br>
+   <div class="inputBox">
+                <div class="flex-NoAlign">
+
+                    <i class="fa-brands fa-product-hunt"></i>
+
+
+
+                   <input id="textarea" type="text" placeholder="Qaysi xizmatimizga">
+                </div>
+
+            </div>
+            <br>
+            <button onclick="handleSend()" id="sendBtn" class="Send-btn">Yuborish</button>
+            <br>
+            <br>
+            <br>
+        </form>
+
+
+     
+    </section>
+    <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-logo">
+      <h2>JST <i class="fas fa-clinic-medical"></i></h2>
+      <p>Sog‘lig‘ingiz – biz uchun muhim!</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Sahifalar</h4>
+      <ul>
+        <li><a href="#">Biz haqimizda</a></li>
+        <li><a href="#">Xizmatlar</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Aloqa</h4>
+      <p><i class="fas fa-phone"></i> +998 90 123 45 67</p>
+      <p><i class="fas fa-envelope"></i> info@jst-klinika.uz</p>
+      <p><i class="fas fa-map-marker-alt"></i> Toshkent, O‘zbekiston</p>
+    </div>
+
+    <div class="footer-social">
+      <h4>Ijtimoiy tarmoqlar</h4>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-telegram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    &copy; 2025 JST Klinika. Barcha huquqlar himoyalangan.
+  </div>
+</footer>
+<script src="./index.js"></script>
+</body>
+
+</html>
